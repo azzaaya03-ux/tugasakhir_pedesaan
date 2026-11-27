@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desa Sukamaju Kutai Timur - Pesona Alam & Budaya Kalimantan</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            color: #333;
+            line-height: 1.6;
+            background-color: #f9fbf9;
+        }
+
+        header {
+            background-color: #1b5e20;
+            color: white;
+            padding: 1rem 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #c8e6c9;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), 
+                        url('https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            max-width: 680px;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #2e7d32;
+            color: white;
+            padding: 12px 28px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #1b5e20;
+        }
+
+        section {
+            padding: 4rem 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: #1b5e20;
+            margin-bottom: 2.5rem;
+        }
+
+        .profil-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .profil-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .profil-img {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .profil-img img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .potensi-bg {
+            background-color: #eef5ef;
+        }
+
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            color: #1b5e20;
+            margin-bottom: 10px;
+        }
+
+        .kontak-box {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .kontak-box p {
+            margin: 10px 0;
+        }
+
+        .map-wrapper {
+            margin-top: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid #d8e5da;
+        }
+
+        .map-wrapper iframe {
+            width: 100%;
+            height: 360px;
+            border: 0;
+            display: block;
+        }
+
+        .map-actions {
+            margin-top: 16px;
+        }
+
+        footer {
+            background-color: #123c16;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            nav ul { gap: 10px; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Desa Sukamaju Kutai Timur</div>
+        <nav>
+            <ul>
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#potensi">Potensi Desa</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="beranda" class="hero">
+        <h1>Selamat Datang di Desa Sukamaju</h1>
+        <p>Menjelajahi harmoni alam tropis Kalimantan, keberagaman budaya masyarakat, dan potensi perkebunan unggul di Kabupaten Kutai Timur.</p>
+        <a href="#profil" class="btn">Jelajahi Desa</a>
+    </section>
+
+    <section id="profil">
+        <h2 class="section-title">Tentang Desa Sukamaju</h2>
+        <div class="profil-container">
+            <div class="profil-text">
+                <h3>Harmoni Alam Tropis & Masyarakat Multikultural</h3>
+                <br>
+                <p>Desa Sukamaju merupakan salah satu desa berkembang di Kecamatan Kongbeng, Kabupaten Kutai Timur, Provinsi Kalimantan Timur. Wilayah ini dikenal dengan bentang alam hijau khas Kalimantan, lahan subur, serta kerukunan warga yang berasal dari beragam latar belakang suku dan budaya.</p>
+                <br>
+                <p>Dengan semangat gotong royong yang kuat, masyarakat Desa Sukamaju menggerakkan perekonomian melalui sektor perkebunan, pertanian pangan, serta pengelolaan potensi ekowisata lokal secara berkelanjutan.</p>
+            </div>
+            <div class="profil-img">
+                <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" alt="Bentang Alam Desa Sukamaju Kutai Timur">
+            </div>
+        </div>
+    </section>
+
+    <section id="potensi" class="potensi-bg">
+        <h2 class="section-title">Potensi & Destinasi Unggulan</h2>
+        <div class="grid-cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=800&q=80" alt="Perkebunan dan Pertanian">
+                <div class="card-content">
+                    <h3>Perkebunan & Pertanian Pangan</h3>
+                    <p>Penghasil komoditas perkebunan kelapa sawit rakyat, karet, serta lahan pertanian palawija dan hortikultura yang menopang ketahanan pangan lokal.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80" alt="Ekowisata Hutan Tropis">
+                <div class="card-content">
+                    <h3>Ekowisata & Alam Tropis</h3>
+                    <p>Panorama perbukitan hijau, aliran sungai alami, dan kawasan hutan tropis Kalimantan yang potensial untuk wisata alam dan edukasi lingkungan.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=800&q=80" alt="UMKM dan Kerajinan Lokal">
+                <div class="card-content">
+                    <h3>UMKM & Kerajinan Khas</h3>
+                    <p>Produk kerajinan anyaman rotan, manik-manik khas Kalimantan Timur, serta berbagai olahan pangan lokal hasil kreasi kelompok UMKM desa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak">
+        <h2 class="section-title">Informasi & Kontak</h2>
+        <div class="kontak-box">
+            <h3>Kantor Pemerintah Desa Sukamaju</h3>
+            <p><strong>Alamat:</strong> 3XQ9+R7G, Suka Maju, Kec. Kongbeng, Kabupaten Kutai Timur, Kalimantan Timur 75655</p>
+            <p><strong>Email:</strong> pemdes@sukamaju-kutim.desa.id</p>
+
+            <div class="map-wrapper">
+                <iframe
+                    src="https://maps.google.com/maps?q=Kantor%20Desa%20Sukamaju%20Kec.%20Kongbeng%20Kabupaten%20Kutai%20Timur%20Kalimantan%20Timur&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen
+                    title="Peta Lokasi Kantor Desa Sukamaju Kutai Timur">
+                </iframe>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
